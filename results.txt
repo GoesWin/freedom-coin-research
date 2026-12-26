@@ -1,0 +1,19 @@
+Page 5 | A B C D, D aggregated
+[10.0, 90.0, 300.0, 600.0]
+[58.1, 174.2, 318.0, 449.7]
+[14.4, 43.2, 78.8, 863.6]
+Page 6 | No payout in 100 and 300 solo blocks, then in 100 blocks with a 10% pool
+0.3660323412732292 0.04904089407128572 2.6561398887587544e-05
+Standard deviation of solo receipts over 100 blocks 99.498743710662
+Page 7–8 | Pool share (%), failure risk (%) for balance 10 at costs 0.8, 1, 1.2 and balance 25 at cost 0.8
+1 88.6 90.4 95.5 73.2
+5 70.2 81.7 90.4 35.0
+10 52.3 72.9 88.4 16.3
+25 20.9 56.0 88.6 1.1
+100 0.0 0.0 100.0 0.0
+Page 9 | Year, miners, annual units per miner, original cohort shares of coins and participants (%)
+1 100 10000 100.0 100.0
+10 190 5263 71.9 52.6
+25 340 2941 51.6 29.4
+50 590 1695 36.7 16.9
+100 1090 917 24.4 9.2
