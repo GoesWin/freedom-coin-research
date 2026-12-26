@@ -1,6 +1,6 @@
 # Freedom Coin • Who can afford to wait for a payout?
 
-[Read the English discussion paper (PDF, 13 pages)](Freedom_Coin_v0.3_EN.pdf) · [Inspect the calculations](reproduce.py) · [See the reference output](results.txt)
+**[Download the English paper (PDF, 13 pages)](https://raw.githubusercontent.com/GoesWin/freedom-coin-research/main/Freedom_Coin_v0.3_EN.pdf)** · [Preview on GitHub](Freedom_Coin_v0.3_EN.pdf) · [Inspect the calculations](reproduce.py) · [See the reference output](results.txt)
 
 **Disclosure.** I connected ideas and asked questions. ChatGPT wrote the full paper and code, searched the literature and ran the calculations. I have yet to verify every result independently. I will weigh feedback and use AI to help understand criticism and draft replies. I take responsibility for the responses I share.
 
